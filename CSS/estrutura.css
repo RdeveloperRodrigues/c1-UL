@@ -1,0 +1,21 @@
+
+body{
+    text-align: center;
+    background-color: papayawhip;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+p{
+    color: blue;
+}
+
+.mude{
+    color: orange;
+}
+
+h1{
+    color: red;
+    background-color: yellow;
+    text-align: center;
+}

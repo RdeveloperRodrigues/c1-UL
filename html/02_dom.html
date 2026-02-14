@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>DOM</h1>
+    <p>manipular HTML usando javascript</p>
+    <hr />
+
+    <p class="msgClass">aqui aparecerá uma mensagem</p>
+    <button onclick="trocarMensagem()">Trocar mensagem</button>
+
+    <hr />
+
+    <p class="exibirMensagem"></p>
+
+    <button onclick="msgDia()">☀</button>
+    <button onclick="msgNoite()"">🌑</button>
+
+
+
+
+
+
+
+
+
+    <script>
+
+        function trocarMensagem() {
+            let mensagem = "acredite nos seus sonhos"
+
+            document.querySelector('.msgClass').innerText = mensagem
+        }
+
+        function msgDia(){
+            let exibe = document.querySelector('.exibirMensagem')
+
+            exibe.innerText = "Bom Dia😄"
+
+        }
+
+        function msgNoite(){
+            let exibe = document.querySelector('.exibirMensagem')
+            exibe.innerText = "Boa Noite🌑"
+
+        }
+
+
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+
+
+
+body{
+    font-family:"League Spartan" ;
+}
+
+.menuLateral {
+    background-color: #656565;
+    color: white;
+    width: 400px;
+    height: 100vh;
+    position: relative;
+}
+
+.menuLateral h1{
+    font-size: 25px;
+}
+.menuLateral img{
+    width: 50px;
+}
+
+.botaoAbrirMenu button {
+    color: black;
+    background: none;
+    position: absolute;
+    top: 5px;
+    right: 1px;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font: inherit;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.menuLateral ul li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+}
+
+.menuLateral ul li {
+    background-color: #656565;
+    border-bottom: 1px solid #777;
+}
+
+
+.menuLateral ul li:hover {
+    background-color: #555;
+    color: #fff;
+}
+
+.menuLateral button {
+    color: white;
+}
+
+.menuLateralPerfil {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+}

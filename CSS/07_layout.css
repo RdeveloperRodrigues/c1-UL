@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+
+
+body {
+    font-family: "League Spartan";
+    color: #444444;
+    background-color: #f5f5f5;
+    margin: 50px ;
+}
+
+.menuSuperior {
+    text-align: center;
+    background-color: #fff;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 1px 2px 3px #ccc;
+    margin: 0px 0px 30px 0px;
+}
+
+.menuSuperiorBotao {
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    margin: 20px;
+    padding: 7px 25px;
+    border-radius: 5px;
+}
+
+.menuSuperiorBotao:hover {
+    background-color: #044181;
+}
+
+.card{
+    background-color: #fff;
+    width: 275px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 1px 2px 3px #ccc;
+    /* margin:0px; */
+}
+
+.cardBotao{
+    background-color: #28A745;
+    border: none;
+    width: 100%;
+    margin: 0px;
+}
+.cardBotao:hover{
+    background-color: #0c521c;
+    
+}

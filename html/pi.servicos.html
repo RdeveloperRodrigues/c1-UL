@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+
+    <ul>
+        <li>
+            <a href="#">Serviços domesticos</a>
+        </li>
+
+        <li>
+            <a href="#">Reforma e reparos</a>
+        </li>
+
+        <li>
+            <a href="#">Assistencia tecnica</a>
+        </li>
+
+        <li>
+            <a href="#">Autos</a>
+        </li>
+
+        <li>
+            <a href="#">Tecnologia</a>
+        </li>
+    </ul>
+
+    <input type="text" placeholder="O que você precisa?"> <button>🔎</button>
+
+    <hr />
+
+
+    <form onsubmit="salvarPedido(event)">
+        <h2>Cadastrar pedido</h2>
+        <!-- serviço -->
+        <input type="text" placeholder="digite o serviço que precisa.." class="servico">
+
+        <br /> <br />
+        <!-- data que precisa -->
+        <input type="date" class="data">
+
+        <br><br>
+        <!-- localização -->
+        <input type="text" placeholder="Digite sua localização" class="localizacao">
+
+        <br /><br />
+
+        <!-- Descrição do serviço -->
+        <p>Descrição do serviço:</p>
+        <textarea name="" id="" placeholder="Digite aqui" class="descricao"></textarea>
+        <br />
+
+        <button>Enviar</button>
+
+    </form>
+    <br /> <br />
+
+    <table border class="tabela">
+        <tr>
+            <td>serviço</td>
+            <td>Data</td>
+            <td>localização</td>
+            <td>descrição</td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+
+    </table>
+
+
+    <script>
+
+        function salvarPedido(e) {
+            e.preventDefault()
+            let servico = document.querySelector(".servico").value
+            let data = document.querySelector(".data").value
+            let localizacao = document.querySelector(".localizacao").value
+            let descricao = document.querySelector(".descricao").value
+            let tabela = document.querySelector(".tabela")
+
+
+            tabela.innerHTML += `
+            <tr>
+                <td>${servico}</td>
+                <td>${data}</td>
+                <td>${localizacao}</td>
+                <td>${descricao}</td>
+            </tr>
+            `
+        }
+
+    </script>
+
+
+
+
+
+</body>
+
+</html>

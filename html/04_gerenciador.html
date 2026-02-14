@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>Gerenciamento de usuarios</h1>
+    <p>Encontre os usuarios cadastrados, cria um novo, altera ou remove</p>
+    <hr />
+
+    <!-- CRUD = CREATE, READ, UPDATE, DELETE -->
+
+    <h2>Cadastrar</h2>
+
+    <form onsubmit="salvar(event)">
+
+        <label>
+            Digite o seu Nome:
+            <input type="text" class="nome" />
+        </label>
+
+        <br /> <br />
+
+        <label>
+            Digite a sua senha:
+            <input type="password" class="email" />
+        </label>
+
+        <br /> <br />
+
+        <label>
+            Digite a sua senha:
+            <input type="password" class="senha" />
+        </label>
+
+        <br /> <br />
+
+        <button type="reset">cancelar</button>
+        <br /> <br />
+        <button type="submit">Salvar</button>
+
+    </form>
+
+    <hr />
+    <h2>Listagem</h2>
+
+    <table border class="tabela">
+        <tr>
+            <td>nome</td>
+            <td>Email</td>
+            <td>senha</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+
+    </table>
+
+    <!-- SCRIPT -->
+    <script>
+
+        function salvar(e) {
+            e.preventDefault()
+            
+            //SELETORES//
+            let nome = document.querySelector(".nome").value
+            let email = document.querySelector(".email").value
+            let senha = document.querySelector(".senha").value
+            let tabela = document.querySelector(".tabela")
+
+
+            let conteudo = `
+            <tr>
+                 <td>${nome}</td>
+                 <td>${email}</td>
+                 <td>${senha}</td>
+            </tr>
+            `
+            tabela.innerHTML += conteudo
+
+
+        }
+
+
+    </script>
+</body>
+
+</html>
